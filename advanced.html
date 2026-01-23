@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="UTF-8">
         <title>Advanced Search</title>
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <div class="logo">
+        <div style="letter-spacing: -2px">
             <span class="blue">G</span>
             <span class="red">o</span>
             <span class="yellow">o</span>
@@ -16,22 +17,82 @@
         <div class="top-right">
             <a href="search.html">Google Search</a>
         </div>
+        <h2 style="color: red">Advanced Search</h2>
+        <h4>Find web pages that meet the following criteria...</h4>
+        
         <form action="https://www.google.com/search" method="get" class="advanced-form">
-            
-            <label>All theae words:</label>
+
+            <label>Includes all of the following words:</label>
             <input type="text" name="as_q">
             
-            <label>This exact word or phrase:</label>
+            <label>It exactly matches the following words or phrases:</label>
             <input type="text" name="as_epq">
-            
-            <label>Any of these words:</label>
+
+            <label>Contains any of the following words:</label>
             <input type="text" name="as_oq">
-            
-            <label>None of these words:</label>
+
+            <label>It does not contain any of the following words:</label>
             <input type="text" name="as_eq">
             
+            <h4>Then narrow down the search based on the following conditions...</h4>
             <br>
-            <input type="submit" value="Advanced Search" class="advanced-button">
+            
+            <label>language:</label>
+            <select name="lr">
+                <option value=" ">Language not limited</option>
+                <option value="lange_zh-TW">Chinese</option>
+                <option value="lang_en">English</option>
+            </select>
+            
+            <label>region:</label>
+            <select name="cr">
+                <option value=" ">any region</option>
+                <option value="countryTW">Taiwan</option>
+                <option value="countryUS">United States</option>
+            </select>
+            
+            <label>last update:</label>
+            <select name="as_qdr">
+                <option value=" ">anytime</option>
+                <option value="d">past 24 hour</option>
+                <option value="w">past week</option>
+                <option value="m">past month</option>
+            </select>
+            
+            <label>Website or domain:</label>
+            <input type="text" name="as_sitesearch">
+
+            <label>terms appearing:</label>
+            <select name="as_occt">
+                <option value="">anywhere in the page</option>
+                <option value="title">in the title of the page</option>
+                <option value="body">in the text of the page</option>
+                <option value="url">in the URL of the page</option>
+                <option value="links">in links to the page</option>
+            </select>
+
+            <label>file type:</label>
+            <select name="as_filetype">
+                <option value="">any format</option>
+                <option value="pdf">PDF</option>
+                <option value="doc">DOC</option>
+                <option value="ppt">PPT</option>
+                <option value="xls">XLS</option>
+            </select>
+
+            <label>usage rights:</label>
+            <select name="tbs">
+                <option value="">not filtered by license</option>
+                <option value="sur:f">free to use or share</option>
+                <option value="sur:fc">free to use or share, even commercially</option>
+                <option value="sur:fmc">free to use, share or modify</option>
+                <option value="sur:fm">free to use, share or modify, even commercially</option>
+            </select>
+
+            <button type="submit" class="advanced-button">
+                Advanced Search
+            </button>
         </form>
+
     </body>
 </html>

@@ -20,32 +20,46 @@ body{
 }
 
 .search-form input[type="text"]{
-    width: 450px;
+    width: 50px;
     padding: 10px;
     border-radius: 25px;
     border: 1px solid #ccc;
 }
 
 .advanced-form{
-    margin: 10px;
-    text-align: center;
+    display: grid;
+    grid-template-columns: 220px 500px;
+    row-gap: 16px;
+    column-gap: 12px;
+    margin-top: 20px;
+}
+
+.advanced-form input[type="text"]{
+    height: 28px;
+    padding: 4px 6px;
+    font-size: 13px;
+    border: 1px solid #d9d9d9;
 }
 
 .advanced-form label{
-    display: block;
-    margin-top: 10px;
+    text-align: right;
+    line-height: 28px;
+    font-size: 13px;
 }
-
-.advanced-form input{
-    width: 400px;
-}
-
 .advanced-button{
-    margin-top: 20px;
-    background-color: #1a73e8;
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 10px;
+    background-color: #4d90fe;
     color: white;
-    padding: 10px;
-    border: none;
+    border: 1px solid #3079ed;
+    padding: 6px 14px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.advanced-button:hover{
+    background-color: #357ae8;
 }
 
 .logo{
@@ -58,6 +72,13 @@ body{
     letter-spacing: -12px;
 }
 
+.advanced-form select{
+    height: 28px;
+    font-size: 13px;
+    border: 1px solid #d9d9d9;
+    padding: 2px 4px;
+    background-color: white;
+}
 .blue{color: #4285F4}
 .red{color: #DB4437}
 .yellow{color: #F4B400}
